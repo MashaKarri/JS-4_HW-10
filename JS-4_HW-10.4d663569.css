@@ -1,0 +1,162 @@
+body {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  font-family: IBM Plex Serif, serif;
+  font-size: 16px;
+  display: flex;
+}
+
+.title {
+  color: #2a4500;
+  font-family: Bodoni Moda, serif;
+  font-size: 36px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  width: 100px;
+  padding: 5px 10px;
+  font-family: IBM Plex Serif, serif;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.message-block {
+  color: #000;
+  background-color: #eed1ff;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 230px;
+  height: 200px;
+  font-size: 15px;
+  display: flex;
+}
+
+.shapes-container {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 650px;
+  min-height: 250px;
+  margin: 20px 0;
+  display: flex;
+}
+
+.square, .circle, .diamond {
+  transition: all 1s;
+}
+
+.square {
+  background-color: #265834;
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+  display: inline-block;
+}
+
+.circle {
+  background-color: #3b5472;
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+  display: inline-block;
+}
+
+.diamond {
+  background-color: #3f9775;
+  width: 90px;
+  height: 90px;
+  transform: rotate(45deg);
+}
+
+.startBtn {
+  background-color: #12e7ff;
+}
+
+.game {
+  gap: 70px;
+  margin: 50px;
+  display: flex;
+}
+
+.shape {
+  cursor: pointer;
+  width: 120px;
+  height: 120px;
+}
+
+.star {
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+  background: #ffc400;
+}
+
+.hexagon {
+  clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+  background: #ff0062;
+}
+
+.triangle {
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+  background: #14fcd2;
+}
+
+#time {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.game-end {
+  color: #000;
+  background-color: #f0f8ff;
+  justify-content: center;
+  align-items: center;
+  width: 250px;
+  height: 100px;
+  padding: 10px 15px;
+  font-size: 30px;
+  display: flex;
+}
+
+.seconds-input {
+  text-align: center;
+  color: #000;
+  background-color: #ffd321;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  width: 200px;
+  padding: 8px 10px;
+  font-size: 15px;
+}
+
+.seconds-input:focus {
+  border: 1px solid #3f1a00;
+}
+
+.startTimerBtn {
+  color: #000;
+  background-color: #fe6321;
+  margin-top: 15px;
+}
+
+.message {
+  color: #000;
+  background-color: #d1f1db;
+  border: 1px solid #98ae9e;
+  justify-content: center;
+  align-items: center;
+  width: 400px;
+  height: 250px;
+  margin: 36px;
+  font-size: 18px;
+  display: flex;
+}
+/*# sourceMappingURL=JS-4_HW-10.4d663569.css.map */
