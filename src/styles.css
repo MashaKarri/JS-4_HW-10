@@ -1,0 +1,182 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "IBM Plex Serif", serif;
+  font-size: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.title {
+  font-family: "Bodoni Moda", serif;
+  font-size: 36px;
+  color: #2a4500;
+}
+
+button {
+  width: 100px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  font-family: "IBM Plex Serif", serif;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+
+/* Task №1 */
+.message-block {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 230px;
+  height: 200px;
+  background-color: #eed1ff;
+  color: #000000;
+  font-size: 15px;
+}
+
+
+/* Task №2 */
+.shapes-container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 650px;
+  min-height: 250px;
+  margin: 20px 0;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.square,
+.circle,
+.diamond {
+  transition: all 1s ease;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  background-color: #265834;
+  display: inline-block;
+  margin: 10px;
+}
+
+.circle {
+  width: 100px;
+  height: 100px;
+  background-color: #3b5472;
+  border-radius: 50%;
+  display: inline-block;
+  margin: 10px;
+}
+
+.diamond {
+  width: 90px;
+  height: 90px;
+  background-color: #3f9775;
+  transform: rotate(45deg);
+}
+
+
+/* Task №3 */
+.startBtn {
+  background-color: rgb(18, 231, 255);
+}
+
+.game {
+  display: flex;
+  gap: 70px;
+  margin: 50px;
+}
+
+.shape {
+  width: 120px;
+  height: 120px;
+  cursor: pointer;
+}
+
+.star {
+  background: rgb(255, 196, 0);
+  clip-path: polygon(
+    50% 0%,
+    61% 35%,
+    98% 35%,
+    68% 57%,
+    79% 91%,
+    50% 70%,
+    21% 91%,
+    32% 57%,
+    2% 35%,
+    39% 35%
+  );
+}
+
+.hexagon {
+  background: rgb(255, 0, 98);
+  clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+}
+
+.triangle {
+  background: rgb(20, 252, 210);
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+#time {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.game-end {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 250px;
+  height: 100px;
+  padding: 10px 15px;
+  background-color: aliceblue;
+  font-size: 30px;
+  color: black;
+}
+
+
+/* Task №4 */
+.seconds-input {
+  width: 200px;
+  padding: 8px 10px;
+  text-align: center;
+  background-color: rgb(255, 211, 33);
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  font-size: 15px;
+  color: rgb(0, 0, 0);
+}
+
+.seconds-input:focus {
+  border: #3f1a00 solid 1px;
+}
+
+.startTimerBtn {
+  background-color: rgb(254, 99, 33);
+  margin-top: 15px;
+  color: rgb(0, 0, 0);
+}
+
+.message {
+  width: 400px;
+  height: 250px;
+  background-color: #d1f1db;
+  border: #98ae9e solid 1px;
+  color: #000000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  margin: 36px;
+}
